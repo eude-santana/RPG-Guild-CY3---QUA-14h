@@ -1,6 +1,6 @@
 import './App.css';
 
-import { BowserRouter as Router, Route, Routes } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import { Navbar } from './components/navbar';
 import { Home } from './components/home';
 import { Guilds } from './components/guilds';
